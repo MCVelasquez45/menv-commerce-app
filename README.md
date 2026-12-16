@@ -21,10 +21,7 @@ menv-commerce-app/
 │
 ├── server/               # Node.js backend
 │   ├── config/           # Mongoose connection config
-<< features/backend
-|   ├── seed/             # seed product for mongodb (e.g., seedproduct.js)
-=======
->>>> main
+│   ├── seed/             # Seed data for MongoDB (e.g., seedproduct.js)
 │   ├── controllers/      # Business logic (e.g., productController.js)
 │   ├── models/           # MongoDB models (e.g., productModel.js)
 │   ├── routes/           # Express routes (e.g., productRoutes.js)
